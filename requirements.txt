@@ -1,0 +1,5 @@
+opencv-python
+numpy
+mediapipe
+matplotlib
+ultralytics          # YOLOv8 — used for object detection & classification
